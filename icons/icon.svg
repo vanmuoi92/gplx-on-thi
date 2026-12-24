@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#146c43"/>
+  <rect x="96" y="150" width="240" height="170" rx="18" fill="#f7faf7"/>
+  <path d="M336 200h64l48 60v60H336z" fill="#f7faf7"/>
+  <rect x="356" y="214" width="40" height="40" rx="6" fill="#146c43"/>
+  <circle cx="170" cy="340" r="36" fill="#0b3d26" stroke="#f7faf7" stroke-width="12"/>
+  <circle cx="390" cy="340" r="36" fill="#0b3d26" stroke="#f7faf7" stroke-width="12"/>
+  <text x="216" y="262" font-family="Helvetica, Arial, sans-serif" font-size="88" font-weight="700" fill="#146c43" text-anchor="middle">C</text>
+</svg>
